@@ -1,0 +1,67 @@
+/* Basic layout */
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,Helvetica,sans-serif;background:#f5f8ff;color:#122030}
+
+/* Header */
+.header{display:flex;align-items:center;gap:12px;padding:14px;background:#0b3d91;color:#fff}
+.logo{width:74px;background:#fff;padding:6px;border-radius:8px}
+.head-text h1{margin:0;font-size:18px}
+.head-text h2{margin:2px 0 0;font-size:13px;color:#dbeaff}
+
+/* Controls */
+.controls{background:#fff;padding:12px;margin:14px;border-radius:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:0 6px 18px rgba(11,61,145,0.06)}
+.controls label{font-weight:700;font-size:13px}
+.controls select,.controls input{padding:8px 10px;border-radius:8px;border:1px solid #d6e7ff}
+.controls button{background:#0b3d91;color:#fff;border:none;padding:8px 14px;border-radius:8px;font-weight:700;cursor:pointer}
+
+/* disabled look */
+.input-disabled{opacity:0.45;pointer-events:none}
+
+/* Simulation area */
+.sim-area{margin:14px;background:#fff;border:2px dashed #cfe2ff;border-radius:10px;height:760px;padding:6px;position:relative;overflow:hidden}
+.hint{text-align:center;margin-top:330px;color:#7b8aa6}
+
+/* SVG styling - lines, paths, packets */
+svg{width:100%;height:100%;display:block}
+.senderLine,.receiverLine{stroke:#0b3d91;stroke-width:2}
+.label{font-size:14px;font-weight:700;fill:#10213e}
+
+/* dashed paths */
+.pathData{stroke:#1e73d8;stroke-width:2;fill:none;stroke-dasharray:8 8;marker-end:url(#arrowData)}
+.pathAck{stroke:#2aa745;stroke-width:2;fill:none;stroke-dasharray:6 6;marker-end:url(#arrowAck)}
+.pathErr{stroke:#ff0000;stroke-width:2;fill:none;stroke-dasharray:6 6}
+
+/* packet rects */
+.pktRect{fill:#ffe77a;stroke:#c9a000;stroke-width:2;rx:6}
+.pktAck{fill:#bfffa0;stroke:#3d8b00;stroke-width:2;rx:6}
+.pktErr{fill:#ff9a9a;stroke:#a40000;stroke-width:2;rx:6}
+
+/* text styles */
+.small{font-size:12px;fill:#0b2b3a}
+.errX{fill:#ff0000;font-weight:800;font-size:22px}
+.errLabel{fill:#b80000;font-weight:700;font-size:13px}
+
+/* helper text */
+.small-muted{font-size:12px;fill:#666}
+
+/* responsive */
+@media (max-width:900px){
+  .sim-area{height:560px}
+  .head-text h1{font-size:16px}
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  background: #0b3d91;
+  color: #ffffff;
+  font-size: 14px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(11, 61, 145, 0.15);
+}
+
+.footer p {
+  margin: 3px 0;
+}

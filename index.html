@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Flow Control Simulation - IIST</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <img src="images/iist.png" class="logo" alt="IIST Logo">
+  <div class="head-text">
+    <h1>Indore Institute of Science & Technology</h1>
+    <h2>Flow Control — Stop & Wait | Sliding Window | Go-Back-N | Selective Repeat</h2>
+  </div>
+</header>
+
+<div class="controls">
+  <label for="protocol">Protocol</label>
+  <select id="protocol">
+    <option value="">Select</option>
+    <option value="sw">Stop & Wait</option>
+    <option value="sld">Sliding Window</option>
+    <option value="gbn">Selective Repeat (ARQ)</option>
+    <option value="sr">Go Back N (ARQ)</option>
+  </select>
+
+  <label for="totalFrames">Total Frames</label>
+  <input id="totalFrames" type="number" value="8" min="1" max="12">
+
+  <label for="windowSize">Window Size</label>
+  <input id="windowSize" type="number" value="3" min="1" max="6">
+
+  <label for="errorFrame">Error Frame (0-based)</label>
+  <input id="errorFrame" type="number" placeholder="Optional">
+
+  <button id="startBtn">Start</button>
+  <button id="resetBtn" disabled>Reset</button>
+</div>
+
+<div id="simArea" class="sim-area">
+  <p class="hint">Choose protocol and press Start.</p>
+</div>
+
+<script src="script.js"></script>
+<footer class="footer">
+  <p><strong>Submitted To:</strong> Mr. Rakesh Verma</p>
+  <p><strong>Submitted By:</strong> Riya Maity(57)</p>
+  <p><strong>III Year — IT Department</strong></p>
+</footer>
+
+</body>
+</html>
